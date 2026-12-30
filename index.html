@@ -1,37 +1,40 @@
 <!doctype html>
 <html lang="uk">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Малий веб — портфоліо</title><meta name="description" content="Особисте портфоліо веброзробки. Вибрані демонстраційні роботи: Тиха кава, Контур, Крихта."><link rel="stylesheet" href="styles.css"></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Малий веб — портфоліо</title><meta name="description" content="Особисте портфоліо веброзробки. Вибрані демонстраційні роботи: Тиха кава, Контур, Крихта."><meta name="theme-color" content="#f7f6f1"><link rel="preload" href="assets/manrope-bold.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="styles.css"></head>
 <body>
+<a class="skip" href="#main">Перейти до вмісту</a>
 <header class="head"><div class="wrap nav"><a href="./" class="wordmark" aria-label="Малий веб, головна">малий<span>веб.</span></a><nav aria-label="Навігація"><a href="#works">Роботи</a><a href="#about">Про мене</a></nav><span class="note">Портфоліо / 2026</span></div></header>
-<main class="wrap">
-<section class="intro"><h1>Дизайн<br><span>і веброзробка.</span></h1><p>Мені цікаво проєктувати прості сайти, які зручні в повсякденному житті. Нижче — самостійні роботи для практики, від ідеї до коду.</p></section>
+<main class="wrap" id="main" tabindex="-1">
+<section class="intro">
+<div><p class="eyebrow">Незалежне портфоліо · Україна</p><h1>Малий бізнес.<br><span>Виразний веб.</span></h1></div>
+<div class="intro-copy"><p>Створюю сайти, онлайн-меню та каталоги, якими легко користуватися з телефону. Ось три приклади того, як може виглядати ваш сайт.</p><a class="intro-link" href="#works">Переглянути роботи <span aria-hidden="true">↓</span></a></div></section>
 <section id="works" class="works" aria-label="Вибрані роботи">
-<div class="sectionline"><h2>Вибрані роботи</h2><p>Три інтерактивні концепти</p></div>
+<div class="sectionline"><h2>Вибрані роботи</h2><p>01 — 03 / Концепти</p></div>
 <article class="case featured">
 <div class="stage stage-coffee">
-<div class="art coffee-art"><span>тиха<br>кава.</span><img src="assets/coffee-art.svg" alt=""></div>
+<div class="art coffee-art"><span>тиха<br>кава.</span><img src="assets/coffee-art.svg" alt="" width="420" height="360" fetchpriority="high"></div>
 <div class="screen coffee-screen" aria-hidden="true" inert><iframe src="menu.html?preview=1" title="Попередній перегляд власного меню Тиха кава" loading="eager" tabindex="-1"></iframe></div>
 <a class="stage-link" href="menu.html" aria-label="Відкрити демо Тиха кава"></a>
 </div>
-<div class="case-desc"><div><h3><a href="menu.html">Тиха кава</a></h3><p>Мобільне меню кав’ярні</p></div><a class="open" href="menu.html">Дивитись проєкт</a></div>
+<div class="case-desc"><div><span class="project-type">01 / Кав’ярня</span><h3><a href="menu.html">Тиха кава</a></h3><p>Меню без PDF: три категорії, зрозумілі ціни та QR-код для столика.</p></div><a class="open" href="menu.html">Відкрити демо <span aria-hidden="true">↗</span></a></div>
 </article>
 <div class="case-pair">
 <article class="case">
-<div class="stage stage-studio"><div class="art studio-art"><span>КОН<br>ТУР<span class="dot">.</span></span><img src="assets/studio-art.svg" alt=""></div>
+<div class="stage stage-studio"><div class="art studio-art"><span>КОН<br>ТУР<span class="dot">.</span></span><img src="assets/studio-art.svg" alt="" width="350" height="300" loading="lazy"></div>
 <div class="screen studio-screen" aria-hidden="true" inert><iframe src="studio.html?preview=1" title="Попередній перегляд власного демо Контур" loading="lazy" tabindex="-1"></iframe></div>
 <a class="stage-link" href="studio.html" aria-label="Відкрити демо Контур"></a></div>
-<div class="case-desc"><div><h3><a href="studio.html">Контур</a></h3><p>Сторінка студії та запис</p></div><a class="open" href="studio.html">Дивитись</a></div>
+<div class="case-desc"><div><span class="project-type">02 / Послуги</span><h3><a href="studio.html">Контур</a></h3><p>Прайс, вибір стрижки та текст заявки для месенджера.</p></div><a class="open" href="studio.html">Відкрити <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="case">
-<div class="stage stage-bakery"><div class="art bakery-art"><span>Крихта</span><img src="assets/bread-art.svg" alt=""></div>
+<div class="stage stage-bakery"><div class="art bakery-art"><span>Крихта</span><img src="assets/bread-art.svg" alt="" width="350" height="280" loading="lazy"></div>
 <div class="screen bakery-screen" aria-hidden="true" inert><iframe src="catalog.html?preview=1" title="Попередній перегляд власного каталогу Крихта" loading="lazy" tabindex="-1"></iframe></div>
 <a class="stage-link" href="catalog.html" aria-label="Відкрити демо Крихта"></a></div>
-<div class="case-desc"><div><h3><a href="catalog.html">Крихта</a></h3><p>Каталог ремісничої пекарні</p></div><a class="open" href="catalog.html">Дивитись</a></div>
+<div class="case-desc"><div><span class="project-type">03 / Каталог</span><h3><a href="catalog.html">Крихта</a></h3><p>Вітрина випічки з фільтрами, списком і підрахунком вартості.</p></div><a class="open" href="catalog.html">Відкрити <span aria-hidden="true">↗</span></a></div>
 </article>
 </div>
-<p class="disclosure">Показані власні демонстраційні інтерфейси, а не замовлення реальних клієнтів. Дані закладів умовні. Натисніть на будь-яку роботу, щоб спробувати функції.</p>
+<p class="disclosure">Усі три роботи — самостійні концепти, а не замовлення клієнтів. Назви й дані умовні; кожен сайт можна відкрити та спробувати.</p>
 </section>
-<section class="about" id="about"><div><h2>Про мене</h2><p class="about-statement">Від першого екрана<br>до робочого сайту.</p></div><div><p>Працюю з візуальною частиною та веброзробкою. У цих проєктах мені було важливо, щоб сторінки добре виглядали на телефоні, а взаємодії були зрозумілими без інструкцій.</p><p>Якщо ви отримали це посилання від мене, можна написати в той самий месенджер.</p></div></section>
+<section class="about" id="about"><div><h2>Про мене</h2><p class="about-statement">Три речі, які<br>мають значення.</p></div><div><dl class="principles"><div><dt>01</dt><dd>Зрозуміла структура</dd></div><div><dt>02</dt><dd>Телефон на першому місці</dd></div><div><dt>03</dt><dd>Робочі, а не декоративні функції</dd></div></dl><p class="contact">Маєте ідею для сайту? Якщо отримали це посилання від мене, напишіть у той самий месенджер.</p></div></section>
 </main>
 <footer class="foot"><div class="wrap"><a href="./" class="wordmark">малий<span>веб.</span></a><span>Особисте портфоліо · 2026</span><a href="#works">До робіт</a></div></footer>
 </body></html>
