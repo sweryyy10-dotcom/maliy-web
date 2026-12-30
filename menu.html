@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="uk">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Тиха кава — меню (демо)</title><link rel="stylesheet" href="demo.css"><script>if(new URLSearchParams(location.search).has('preview'))document.documentElement.classList.add('preview')</script></head>
+<body class="coffee">
+<div class="demobar"><div class="frame"><a href="./">Портфоліо</a><span>Демо · ціни умовні</span></div></div>
+<main class="frame"><header class="heading"><div><small>Кав’ярня / меню</small><h1>тиха<br>кава.</h1><p>Тепла чашка, щось солодке і час для себе.</p></div><img class="hero-art" src="assets/coffee-art.svg" alt="Ілюстрація чашки кави"></header>
+<section class="section"><div class="section-title"><h2>Меню</h2><p>Ціни в гривнях</p></div><div id="tabs" class="tabs" role="group" aria-label="Категорії"></div><div id="items" class="list" aria-live="polite"></div><p class="fine">Демонстраційні ціни й склад. У реальному меню інформацію підтверджує заклад.</p></section>
+<section class="panel qr"><img src="assets/menu-qr.svg" alt="QR-код до цього демонстраційного меню"><div><h2>Меню за QR-кодом</h2><p>Відкрийте меню камерою телефону. <a href="menu.html">Пряме посилання</a> · <a href="assets/menu-qr.svg" download>Завантажити QR</a>.</p></div></section><a class="return" href="./">До портфоліо</a>
+</main>
+<script>
+const data=[['Кава','Еспресо','30 мл',40],['Кава','Американо','130 мл',45],['Кава','Капучино','Молоко, еспресо · 200 мл',65],['Кава','Флет-вайт','Подвійний еспресо, молоко · 180 мл',75],['Кава','Лате','Молоко, еспресо · 300 мл',75],['Чай','Чорний чай','З лимоном · 300 мл',45],['Чай','М’ятний чай','М’ята та лимон · 300 мл',55],['Чай','Какао','Молоко, какао · 250 мл',65],['Десерти','Масляний круасан','Пшеничне борошно, масло · 65 г',70],['Десерти','Сирний тарт','Сир, ваніль · 110 г',95],['Десерти','Шоколадне печиво','Какао, борошно · 60 г',45]];
+const categories=['Кава','Чай','Десерти'];function show(c){document.getElementById('tabs').innerHTML=categories.map(x=>'<button type="button" aria-pressed="'+(c===x)+'">'+x+'</button>').join('');document.getElementById('items').innerHTML=data.filter(x=>x[0]===c).map(x=>'<article class="menuitem"><h3>'+x[1]+'</h3><strong>'+x[3]+' ₴</strong><p>'+x[2]+'</p></article>').join('');document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>show(b.textContent))}show('Кава');
+</script></body></html>
